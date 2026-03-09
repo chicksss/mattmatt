@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MATT MATT</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#edede9]">
+    <section>
+      <div class="flex flex-row p-5 gap-1 relative">
+        <div>
+          <img src="55.JPG" class="h-42 w-30" alt="" />
+        </div>
+        <div>
+          <img src="2.JPG" class="h-42 w-35" alt="" />
+        </div>
+        <div>
+          <img src="3.JPG" class="h-42 w-35" alt="" />
+        </div>
+      </div>
+      <div class="flex flex-row text-center absolute text-white mt-[-90px]">
+        <div>
+          <h1 class="h-42 w-30 text-6xl">𝓞</h1>
+        </div>
+        <div>
+          <h1 class="h-42 w-30 text-6xl">𝓷</h1>
+        </div>
+        <div>
+          <h1 class="h-42 w-30 text-6xl">𝓮</h1>
+        </div>
+      </div>
+      <div>
+        <div class="text-center w-70 m-auto">
+          <i>𝒴𝑜𝓊 𝒶𝓇𝑒 𝒾𝓃𝓋𝒾𝓉𝑒𝒹 𝒻𝑜𝓇 𝑀𝒶𝓉𝓉 𝓂𝒶𝓉𝓉 𝐵𝒾𝓇𝓉𝒽𝒹𝒶𝓎 𝒫𝒶𝓇𝓉𝓎!!</i>
+        </div>
+        <br />
+        <div class="text-center">
+          <p>
+            April <i class="text-3xl">|</i> <b class="text-2xl">01</b>,
+            <i class="text-3xl">|</i> 2026
+          </p>
+        </div>
+       
+
+        <div class="m-auto justify-center flex mt-4">
+          <div id="countdown-container" class="flex gap-5 text-center font-serif">
+            <div class="time-segment">
+              <span id="days">00</span>
+              <p>Days</p>
+            </div>
+            <div class="time-segment">
+              <span id="hours">00</span>
+              <p>Hours</p>
+            </div>
+            <div class="time-segment">
+              <span id="minutes">00</span>
+              <p>Minutes</p>
+            </div>
+            <div class="time-segment">
+              <span id="seconds">00</span>
+              <p>Seconds</p>
+            </div>
+          </div>
+        </div>
+<br>
+         <div class="text-center text-sm">
+          <p>𝙳𝚘𝚗 𝙿𝚎𝚍𝚛𝚘 𝙼𝚊𝚕𝚊𝚜𝚒𝚚𝚞𝚒 𝙿𝚊𝚗𝚐𝚊𝚜𝚒𝚗𝚊𝚗</p>
+        </div>
+      </div>
+    </section>
+  </body>
+
+  <script>
+    // Set the date we're counting down to
+    const targetDate = new Date("April 01, 2026 23:59:59").getTime();
+
+    // Update the count down every 1 second
+    const timerInterval = setInterval(function () {
+      // Get today's date and time
+      const now = new Date().getTime();
+
+      // Find the distance between now and the target date
+      const distance = targetDate - now;
+
+      // Time calculations for days, hours, minutes and seconds
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor(
+        (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60),
+      );
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      // Output the result in the elements with id="days", etc.
+      document.getElementById("days").innerHTML = days;
+      document.getElementById("hours").innerHTML = hours;
+      document.getElementById("minutes").innerHTML = minutes;
+      document.getElementById("seconds").innerHTML = seconds;
+
+      // If the count down is over, write some text
+      if (distance < 0) {
+        clearInterval(timerInterval);
+        document.getElementById("countdown-container").innerHTML = "EXPIRED";
+      }
+    }, 1000);
+  </script>
+</html>
